@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#762530"/>
+  <rect x="34" y="34" width="1132" height="562" rx="22" stroke="#fdf3eb" stroke-opacity="0.22" stroke-width="2"/>
+  <circle cx="180" cy="520" r="240" fill="#e94e1b" opacity="0.16"/>
+  <circle cx="1040" cy="120" r="200" fill="#f39200" opacity="0.14"/>
+  <!-- Centered Lahori orchard arch mark -->
+  <path d="M555 215V152C555 123 575 101 600 101C625 101 645 123 645 152V215" stroke="#e94e1b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M600 202V132" stroke="#fdf3eb" stroke-width="3" stroke-linecap="round"/>
+  <path d="M600 132C588 130 582 122 583 114C592 115 598 122 600 132Z" fill="#e94e1b"/>
+  <path d="M600 132C612 130 618 122 617 114C608 115 602 122 600 132Z" fill="#e94e1b"/>
+  <path d="M600 162C585 162 577 152 579 142C589 143 597 151 600 162Z" fill="#fdf3eb"/>
+  <path d="M600 162C615 162 623 152 621 142C611 143 603 151 600 162Z" fill="#fdf3eb"/>
+  <polygon points="600,206 609,216 600,226 591,216" fill="#f39200"/>
+  <!-- Brand typography -->
+  <text x="600" y="330" text-anchor="middle" fill="#fdf3eb" font-family="Georgia, serif" font-size="88" font-weight="600" letter-spacing="8">BAGH-E-GUL</text>
+  <text x="600" y="396" text-anchor="middle" fill="#e94e1b" font-family="Georgia, serif" font-style="italic" font-size="46" letter-spacing="5">Apothecary</text>
+  <line x1="330" y1="438" x2="572" y2="438" stroke="#fdf3eb" stroke-opacity="0.35" stroke-width="2"/>
+  <polygon points="600,428 610,438 600,448 590,438" fill="#e94e1b"/>
+  <line x1="628" y1="438" x2="870" y2="438" stroke="#fdf3eb" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="600" y="500" text-anchor="middle" fill="#fdf3eb" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" letter-spacing="5">LAHORI BOTANICAL SKINCARE &amp; HERITAGE ORCHARDS</text>
+  <text x="600" y="544" text-anchor="middle" fill="#f39200" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="4">CRAFTED IN LAHORE · PAKISTAN</text>
+</svg>

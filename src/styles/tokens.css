@@ -1,0 +1,65 @@
+:root {
+  /* Brand Palette (synchronizable live via Admin Panel) */
+  --color-orange: #e94e1b;
+  --color-border: #762530;
+  --color-white: #fdf3eb;
+  --color-yellow: #f39200;
+  --color-card-peach: #ffe9d7;
+
+  /* Utility Surfaces */
+  --color-surface-solid: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.8);
+  --color-shadow-tint: color-mix(in srgb, var(--color-border) 20%, transparent);
+  --color-hairline-light: color-mix(in srgb, var(--color-white) 18%, transparent);
+
+  /* Typography */
+  --font-serif: "ivymode", "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  --font-sans: "ivystyle-sans", "Plus Jakarta Sans", "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  /* Fluid Type Scale matching Editorial Apothecary System */
+  --text-small: 0.875rem;
+  --text-base: 1rem;
+  --text-medium: clamp(1.125rem, calc(1.085rem + 0.165vw), 1.25rem);
+  --text-large: clamp(1.35rem, calc(1.1rem + 1.15vw), 2rem);
+  --text-hero: clamp(2.65rem, calc(2.65rem + 5.95vw), 10rem);
+  --text-display: clamp(2.5rem, calc(1.4rem + 9.5vw), 14rem);
+
+  /* Header & Hero Jar Sizing */
+  --header-offset: clamp(16px, 2vw, 30px);
+  --header-pad-y: clamp(16px, 2.2vw, 30px);
+  --header-brand-width: clamp(102px, 10vw, 135px);
+  --header-safe-top: calc(var(--header-pad-y) + var(--header-brand-width) * 130 / 151);
+  --ph-jar-scale-from: 1.25;
+  --ph-jar-w: clamp(240px, 24vw, 440px);
+  --ph-jar-h: calc(var(--ph-jar-w) * 1013 / 630);
+  --ph-jar-peek: 0.34;
+  --ph-jar-bottom: calc((1 - var(--ph-jar-peek)) * var(--ph-jar-h) * -1);
+
+  /* iOS Safe Areas & Dynamic Viewport */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --app-height: 100svh;
+
+  /* Layout & Spacing */
+  --container-padding: clamp(18px, 2vw, 40px);
+  --grid-gap-x: clamp(12px, 1.45vw, 30px);
+  --space-s: clamp(1.5rem, 3vw, 2.5rem);
+  --space-xs: clamp(2rem, 4vw, 3.75rem);
+  --space-l: clamp(3.5rem, 6vw, 6.25rem);
+  --space-xl: clamp(5rem, calc(var(--space-l) * 2), 14rem);
+
+  /* Radii */
+  --border-round: 15px;
+  --radius-pill: 999px;
+  --radius-circle: 50%;
+
+  /* Motion Durations */
+  --page-transition-duration: 0.37s;
+  --page-cover-duration: 150ms;
+  --page-lift-duration: 220ms;
+  --page-jar-exit-duration: 140ms;
+  --ease-editorial: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}

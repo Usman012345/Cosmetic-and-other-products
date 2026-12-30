@@ -1,0 +1,19 @@
+# Legacy v1 folders (not imported by root src/ or api/)
+client/
+server/
+
+# Build outputs & local dependencies
+dist/
+node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local CMS persistence & logs
+api/_lib/data/.local-cms-store.json
+*.log
+
+# Git metadata
+.git/

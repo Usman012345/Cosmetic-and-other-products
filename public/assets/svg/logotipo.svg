@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="372" viewBox="0 0 1128 372" fill="none">
+  <g fill="#fdf3eb">
+    <text
+      x="564"
+      y="200"
+      text-anchor="middle"
+      font-family="Georgia, 'Times New Roman', serif"
+      font-size="118"
+      font-weight="500"
+      letter-spacing="8"
+    >BAGH-E-GUL</text>
+  </g>
+  <line x1="118" y1="252" x2="430" y2="252" stroke="#e94e1b" stroke-width="2.5" opacity="0.85"/>
+  <polygon points="564,238 574,252 564,266 554,252" fill="#e94e1b"/>
+  <line x1="698" y1="252" x2="1010" y2="252" stroke="#e94e1b" stroke-width="2.5" opacity="0.85"/>
+  <text
+    x="564"
+    y="324"
+    text-anchor="middle"
+    fill="#e94e1b"
+    font-family="Cormorant Garamond, Georgia, serif"
+    font-style="italic"
+    font-size="64"
+    letter-spacing="10"
+  >Apothecary · Lahore</text>
+</svg>

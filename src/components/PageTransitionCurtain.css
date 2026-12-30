@@ -1,0 +1,47 @@
+.page-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background-color: var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: all;
+  will-change: transform;
+  contain: strict;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.page-curtain--covering {
+  animation: curtainCover var(--page-cover-duration) var(--ease-editorial) forwards;
+}
+
+.page-curtain--lifting {
+  pointer-events: none;
+  animation: curtainLift var(--page-lift-duration) var(--ease-smooth) forwards;
+}
+
+.page-curtain__mark {
+  color: var(--color-white);
+  font-size: 1.5rem;
+  opacity: 0.72;
+}
+
+@keyframes curtainCover {
+  from {
+    transform: translate3d(0, 100%, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes curtainLift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(0, -100%, 0);
+  }
+}

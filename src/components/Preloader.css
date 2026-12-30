@@ -1,0 +1,33 @@
+.preloader {
+  position: fixed;
+  inset: 0;
+  height: var(--app-height);
+  z-index: 1500;
+  background-color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.preloader__fruits {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.preloader__fruit {
+  position: absolute;
+  top: 0;
+  width: clamp(56px, 8vw, 112px);
+  height: auto;
+  will-change: transform, opacity;
+}
+
+.preloader__counter {
+  position: relative;
+  z-index: 2;
+  font-size: clamp(3.2rem, 8vw, 7rem);
+  color: var(--color-orange);
+  letter-spacing: 0.04em;
+}

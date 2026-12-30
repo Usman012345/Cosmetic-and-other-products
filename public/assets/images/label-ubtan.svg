@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1572" height="600" viewBox="0 0 1572 600">
+  <rect width="1572" height="600" fill="#fdf3eb"/>
+  <rect x="24" y="24" width="1524" height="552" fill="none" stroke="#762530" stroke-width="5"/>
+  <rect x="42" y="42" width="1488" height="516" fill="none" stroke="#762530" stroke-width="2" stroke-dasharray="14 6"/>
+  <!-- Left wrap panel -->
+  <text x="255" y="220" text-anchor="middle" fill="#762530" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="3">STONE-MILLED</text>
+  <text x="255" y="264" text-anchor="middle" fill="#762530" font-family="Georgia, serif" font-size="28" font-style="italic">Roots &amp; Clays</text>
+  <line x1="175" y1="305" x2="335" y2="305" stroke="#762530" stroke-width="2.5"/>
+  <text x="255" y="352" text-anchor="middle" fill="#762530" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2.5">SUN-DRIED HERBS</text>
+  <text x="255" y="388" text-anchor="middle" fill="#e94e1b" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2.5">LAHORE · PK</text>
+  <!-- Front center face calibrated to BASE_U_OFFSET / (1 - GAP_LABEL) = 55.56% (x = 873) -->
+  <path d="M783 135 C783 92 823 66 873 66 C923 66 963 92 963 135" fill="none" stroke="#762530" stroke-width="3.5"/>
+  <polygon points="873,90 885,106 873,122 861,106" fill="#762530"/>
+  <text x="873" y="206" text-anchor="middle" fill="#762530" font-family="Georgia, serif" font-size="56" font-weight="600" letter-spacing="5">BAGH-E-GUL</text>
+  <text x="873" y="254" text-anchor="middle" fill="#e94e1b" font-family="Georgia, serif" font-style="italic" font-size="34" letter-spacing="3">Apothecary</text>
+  <rect x="648" y="290" width="450" height="72" rx="36" fill="#762530"/>
+  <text x="873" y="335" text-anchor="middle" fill="#fdf3eb" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="3.5">UBTAN &amp; CLAY</text>
+  <text x="873" y="428" text-anchor="middle" fill="#762530" font-family="Georgia, serif" font-size="30">Purifying Polish &amp; Masks</text>
+  <text x="873" y="486" text-anchor="middle" fill="#762530" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" letter-spacing="3">CRAFTED IN LAHORE · EST. 1984</text>
+  <!-- Right wrap panel (rotates into view on scroll spin) -->
+  <text x="1370" y="220" text-anchor="middle" fill="#762530" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="3">MINERAL RICH</text>
+  <text x="1370" y="264" text-anchor="middle" fill="#762530" font-family="Georgia, serif" font-size="28" font-style="italic">Khewra &amp; Multani</text>
+  <line x1="1290" y1="305" x2="1450" y2="305" stroke="#762530" stroke-width="2.5"/>
+  <text x="1370" y="352" text-anchor="middle" fill="#762530" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2.5">190 G · 500 G</text>
+  <text x="1370" y="388" text-anchor="middle" fill="#e94e1b" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2.5">RAW BOTANICALS</text>
+</svg>

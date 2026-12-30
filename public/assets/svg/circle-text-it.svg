@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1168" height="1168" viewBox="0 0 1168 1168" fill="none">
+  <defs>
+    <path
+      id="ringIt"
+      d="M 584, 584 m -472, 0 a 472,472 0 1,1 944,0 a 472,472 0 1,1 -944,0"
+    />
+  </defs>
+  <text
+    fill="#e94e1b"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="62"
+    font-weight="500"
+    letter-spacing="8"
+  >
+    <textPath href="#ringIt" xlink:href="#ringIt" startOffset="0%">BAGH-E-GUL APOTHECARY ◆ BOTANICA ◆ FRUTTETI DI LAHORE ◆</textPath>
+  </text>
+</svg>

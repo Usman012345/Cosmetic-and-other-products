@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="104" viewBox="0 0 99 104" fill="none">
+  <path
+    d="M14 90V44C14 23.5 29.5 8 49.5 8C69.5 8 85 23.5 85 44V90"
+    stroke="#e94e1b"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M24 88V46C24 31 35 19 49.5 19C64 19 75 31 75 46V88"
+    stroke="#fdf3eb"
+    stroke-width="1.6"
+    stroke-dasharray="4 4"
+    opacity="0.7"
+  />
+  <path d="M49.5 78V31" stroke="#fdf3eb" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M49.5 31C41 30 36 24 37 18C43 18 48 23 49.5 31Z" fill="#e94e1b"/>
+  <path d="M49.5 31C58 30 63 24 62 18C56 18 51 23 49.5 31Z" fill="#e94e1b"/>
+  <path d="M49.5 48C38 48 32 41 33 34C41 34 47 40 49.5 48Z" fill="#fdf3eb"/>
+  <path d="M49.5 48C61 48 67 41 66 34C58 34 52 40 49.5 48Z" fill="#fdf3eb"/>
+  <path d="M49.5 64C40 64 35 58 36 52C43 52 48 57 49.5 64Z" fill="#f39200"/>
+  <path d="M49.5 64C59 64 64 58 63 52C56 52 51 57 49.5 64Z" fill="#f39200"/>
+  <polygon points="49.5,82 55.5,89 49.5,96 43.5,89" fill="#e94e1b"/>
+</svg>

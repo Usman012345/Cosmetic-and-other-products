@@ -1,0 +1,185 @@
+.home-main {
+  height: var(--app-height);
+  overflow: hidden;
+  position: relative;
+}
+
+.jar-slider {
+  --jar-marquee-top: 55%;
+  --jar-marquee-angle: 10deg;
+  --jar-circle-rotation: 0deg;
+  --jar-parallax-x: 0;
+  --jar-parallax-y: 0;
+  --jar-item-w: 221.8px;
+  --jar-item-h: 356.7px;
+  --jar-marquee-h: 481.5px;
+
+  position: relative;
+  height: var(--app-height);
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--color-white);
+  user-select: none;
+  touch-action: none;
+  transition: opacity var(--page-jar-exit-duration) ease, transform var(--page-jar-exit-duration) var(--ease-editorial);
+}
+
+.jar-slider.is-flying-out {
+  opacity: 0;
+  transform: scale(0.96) translate3d(0, -18px, 0);
+}
+
+/* Exact Bottom-Centered Burgundy Polygon & Rotating Orange Typographic Circle */
+.jar-slider__shape-layer {
+  position: absolute;
+  inset: auto 50% 0;
+  width: clamp(460px, min(72vw, 118vh), 1240px);
+  z-index: 1;
+  pointer-events: none;
+  transform: translate3d(
+    calc(-50% + var(--jar-parallax-x) * -14px),
+    max(0px, calc(var(--jar-parallax-y) * -10px)),
+    0
+  );
+  transform-origin: center bottom;
+}
+
+.jar-slider__shape-image {
+  width: 100%;
+  height: auto;
+  transform: scale(0.96);
+  transform-origin: center bottom;
+}
+
+.jar-slider__badge--artwork {
+  position: absolute;
+  aspect-ratio: 1;
+  top: 20%;
+  left: 50%;
+  width: 80%;
+  transform: translate3d(
+      calc(-52% + var(--jar-parallax-x) * -10px),
+      calc(var(--jar-parallax-y) * -8px),
+      0
+    )
+    rotate(var(--jar-circle-rotation));
+}
+
+.jar-slider__badge-artwork {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Exact Bottom Prompt */
+.jar-slider__overlay {
+  position: absolute;
+  inset: auto 0 calc(24px + var(--safe-bottom));
+  z-index: 5;
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+  padding-inline: 16px;
+}
+
+.jar-slider__prompt {
+  color: var(--color-white);
+  font-family: var(--font-serif);
+  font-size: calc(var(--text-small) - 1px);
+  letter-spacing: 0.1em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Exact 10deg Tilted Marquee Track */
+.jar-slider__wrapper {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+}
+
+.jar-slider__wrapper.is-grabbing {
+  cursor: grabbing;
+}
+
+.jar-slider__marquee {
+  position: absolute;
+  left: 50%;
+  top: var(--jar-marquee-top);
+  width: 100%;
+  height: var(--jar-marquee-h);
+  transform: translate(-50%, -50%) rotate(var(--jar-marquee-angle));
+}
+
+.jar-slider__track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.jar-slider__item {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: var(--jar-item-w);
+  height: var(--jar-item-h);
+  margin-top: calc(var(--jar-item-h) / -2);
+  will-change: transform;
+  transform-origin: center center;
+  cursor: pointer;
+}
+
+.jar-slider__item:focus-visible {
+  outline: 2px solid var(--color-orange);
+  outline-offset: 6px;
+  border-radius: 16px;
+}
+
+.jar-slider__item--spacer {
+  pointer-events: none;
+  opacity: 0;
+}
+
+.jar-slider__base {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.jar-slider__label {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .jar-slider__shape-layer {
+    width: clamp(320px, min(108vw, 108vh), 680px);
+  }
+
+  .jar-slider {
+    --jar-marquee-top: 53%;
+    --jar-marquee-angle: 7deg;
+  }
+}
+
+@media (max-height: 540px) {
+  .jar-slider {
+    --jar-marquee-top: 58%;
+    --jar-marquee-angle: 5deg;
+  }
+
+  .jar-slider__shape-layer {
+    width: clamp(280px, 90vh, 540px);
+  }
+
+  .jar-slider__overlay {
+    bottom: calc(12px + var(--safe-bottom));
+  }
+}

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="995" height="1600" viewBox="0 0 995 1600" fill="none">
+  <defs>
+    <linearGradient id="apothecaryGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e9cdb6" stop-opacity="0.96"/>
+      <stop offset="18%" stop-color="#fdf3eb" stop-opacity="0.99"/>
+      <stop offset="52%" stop-color="#f8e6d6" stop-opacity="0.97"/>
+      <stop offset="82%" stop-color="#e4c2a7" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#c99f83" stop-opacity="0.97"/>
+    </linearGradient>
+    <linearGradient id="apothecaryFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e94e1b" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#a63125" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#762530" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="brassLid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b5640b"/>
+      <stop offset="30%" stop-color="#f39200"/>
+      <stop offset="62%" stop-color="#f9c25b"/>
+      <stop offset="100%" stop-color="#9e5308"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft base contact shadow -->
+  <ellipse cx="497.5" cy="1534" rx="340" ry="34" fill="#762530" opacity="0.18"/>
+  <!-- Outer glass apothecary jar silhouette calibrated to 630:1013 (995x1600) with cylindrical label band x:57..938 (88.5%) y:432..1392 (27%..87%) -->
+  <path
+    d="M158 286 C158 232 214 202 252 192 L743 192 C781 202 837 232 837 286 L928 416 C936 428 938 446 938 468 L938 1396 C938 1476 874 1520 792 1520 L203 1520 C121 1520 57 1476 57 1396 L57 468 C57 446 59 428 67 416 Z"
+    fill="url(#apothecaryGlass)"
+    stroke="#762530"
+    stroke-width="7"
+  />
+  <!-- Botanical elixir/balm interior visible above and below label band -->
+  <path
+    d="M84 440 C98 412 132 396 178 396 L817 396 C863 396 897 412 911 440 L911 1390 C911 1456 858 1492 786 1492 L209 1492 C137 1492 84 1456 84 1390 Z"
+    fill="url(#apothecaryFill)"
+  />
+  <!-- Glass collar ring -->
+  <rect x="218" y="138" width="559" height="62" rx="14" fill="#fdf3eb" stroke="#762530" stroke-width="6"/>
+  <!-- Amber-brass ribbed cap -->
+  <rect x="184" y="42" width="627" height="106" rx="28" fill="url(#brassLid)" stroke="#762530" stroke-width="7"/>
+  <line x1="234" y1="68" x2="761" y2="68" stroke="#fdf3eb" stroke-width="5" opacity="0.5"/>
+  <!-- Vertical specular glass highlights -->
+  <path
+    d="M126 458 L126 1384 C126 1430 156 1458 198 1464"
+    stroke="#ffffff"
+    stroke-width="18"
+    stroke-linecap="round"
+    opacity="0.38"
+  />
+  <path
+    d="M866 470 L866 1368"
+    stroke="#ffffff"
+    stroke-width="9"
+    stroke-linecap="round"
+    opacity="0.22"
+  />
+</svg>

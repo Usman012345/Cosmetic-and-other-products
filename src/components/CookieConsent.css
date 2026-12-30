@@ -1,0 +1,126 @@
+.site-shell__legal {
+  position: fixed;
+  bottom: calc(10px + var(--safe-bottom));
+  left: calc(max(10px, var(--safe-left)) + 42px);
+  z-index: 800;
+  border-radius: 14px;
+  padding: 0.45rem 0.85rem;
+  background: color-mix(in srgb, var(--color-white) 90%, transparent);
+  backdrop-filter: blur(6px);
+  color: var(--color-border);
+}
+
+.site-legal__link {
+  font-size: var(--text-small);
+  line-height: 1.6;
+  opacity: 0.7;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity 0.2s ease;
+}
+
+.site-legal__link:hover {
+  opacity: 1;
+}
+
+@media (max-width: 1024px) {
+  .site-shell__legal {
+    display: none;
+  }
+}
+
+.cookie-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background-color: color-mix(in srgb, var(--color-border) 45%, transparent);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.cookie-modal {
+  width: 100%;
+  max-width: 480px;
+  background-color: var(--color-white);
+  color: var(--color-border);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-round);
+  padding: 28px;
+  box-shadow: 0 24px 60px var(--color-shadow-tint);
+}
+
+.cookie-modal__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.cookie-modal__head h3 {
+  font-size: 1.75rem;
+  color: var(--color-orange);
+}
+
+.cookie-modal__close {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.cookie-modal__body {
+  font-size: var(--text-base);
+  margin-bottom: 16px;
+}
+
+.cookie-modal__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--text-small);
+  margin-bottom: 22px;
+}
+
+.cookie-modal__meta a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.cookie-modal__status {
+  color: var(--color-orange);
+  font-weight: 600;
+}
+
+.cookie-modal__actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.cookie-btn {
+  padding: 10px 20px;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+
+.cookie-btn--ghost {
+  border: 1px solid var(--color-border);
+}
+
+.cookie-btn--primary {
+  background-color: var(--color-orange);
+  color: var(--color-white);
+}
+
+@media (max-width: 480px) {
+  .cookie-modal-backdrop {
+    padding: 16px;
+  }
+
+  .cookie-modal {
+    padding: 20px;
+  }
+}
