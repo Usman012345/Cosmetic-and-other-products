@@ -22,7 +22,7 @@ export function AdminMonoPackTab({
       <div className="admin-panel__head">
         <div>
           <h2 className="serif-heading">Hotel Miniatures &amp; Amenities (30 ml / 30 g)</h2>
-          <p className="admin-muted">Add, reorder, edit PKR pricing, and bulk-save all single-stay hospitality amenities.</p>
+          <p className="admin-muted">Add, reorder, edit, and bulk-save all single-stay hospitality amenities.</p>
         </div>
         <div className="admin-btn-group">
           <button
@@ -36,7 +36,6 @@ export function AdminMonoPackTab({
                   name: { en: 'New Botanical Amenity', it: 'Nuova Miniatura Botanica' },
                   shelfLife: { en: '24 months', it: '24 mesi' },
                   weight: '30 ml',
-                  pricePkr: 450,
                   sortOrder: prev.length + 1,
                   _isNew: true,
                 },
@@ -135,7 +134,7 @@ export function AdminMonoPackTab({
                   />
                 </div>
               </div>
-              <div className="admin-grid-3">
+              <div className="admin-bilingual">
                 <div>
                   <label className="admin-label">Size / Weight</label>
                   <input
@@ -144,21 +143,6 @@ export function AdminMonoPackTab({
                     onChange={(e) => {
                       const next = [...monoPack];
                       next[idx] = { ...item, weight: e.target.value };
-                      setMonoPack(next);
-                    }}
-                  />
-                </div>
-                <div>
-                  <label className="admin-label">Price (PKR)</label>
-                  <input
-                    type="number"
-                    min="0"
-                    step="10"
-                    className="admin-input"
-                    value={item.pricePkr ?? 0}
-                    onChange={(e) => {
-                      const next = [...monoPack];
-                      next[idx] = { ...item, pricePkr: Math.max(0, Number(e.target.value) || 0) };
                       setMonoPack(next);
                     }}
                   />

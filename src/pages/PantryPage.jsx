@@ -5,7 +5,6 @@ import { PageHero } from '../components/PageHero';
 import { PageIntro } from '../components/PageIntro';
 import { TextReveal } from '../components/TextReveal';
 import { BRAND_TEMPLATE } from '../../shared/brandTemplate';
-import { formatPKR } from '../utils/currency';
 import './PantryPage.css';
 
 export function PantryPage() {
@@ -138,13 +137,9 @@ export function PantryPage() {
   const monoColShelfLife = pantryLabels.monoPackColShelfLife || (lang === 'it' ? 'Conservazione' : 'Shelf life');
   const monoColWeight = pantryLabels.monoPackColWeight || (lang === 'it' ? 'Formato' : 'Size');
 
-  const moveCursorLabel = (e, priceText = '') => {
+  const moveCursorLabel = (e) => {
     const el = cursorLabelRef.current;
     if (!el) return;
-    const nextText = priceText ? `${discoverText} · ${priceText}` : discoverText;
-    if (el.textContent !== nextText) {
-      el.textContent = nextText;
-    }
     el.style.transform = `translate3d(${e.clientX + 14}px, ${e.clientY + 14}px, 0)`;
     el.classList.add('is-visible');
   };
@@ -243,20 +238,13 @@ export function PantryPage() {
                         </tr>
                       </thead>
                       <tbody>
-                        {monoPack.map((item) => {
-                          const itemPrice = item.pricePkr > 0 ? formatPKR(item.pricePkr) : '';
-                          const baseName = itemPrice
-                            ? String(item.name || '').replace(/\s*\(PKR\s+[^)]+\)\s*$/i, '').trim()
-                            : item.name;
-                          const displayName = itemPrice ? `${baseName} (${itemPrice})` : baseName;
-                          return (
-                            <tr key={item.slug}>
-                              <td>{displayName}</td>
-                              <td>{item.shelfLife}</td>
-                              <td>{item.weight}</td>
-                            </tr>
-                          );
-                        })}
+                        {monoPack.map((item) => (
+                          <tr key={item.slug}>
+                            <td>{item.name}</td>
+                            <td>{item.shelfLife}</td>
+                            <td>{item.weight}</td>
+                          </tr>
+                        ))}
                       </tbody>
                     </table>
                   </div>
@@ -266,18 +254,16 @@ export function PantryPage() {
                   {categoryProducts.map((product) => {
                     const detailPath =
                       lang === 'en' ? `/en/dispensa/${product.slug}` : `/dispensa/${product.slug}`;
-                    const priceText = product.pricePkr > 0 ? formatPKR(product.pricePkr) : '';
-                    const accessibleName = priceText ? `${product.name} (${priceText})` : product.name;
                     return (
                       <div key={product.slug} className="product-slide">
                         <a
                           href={detailPath}
-                          aria-label={accessibleName}
+                          aria-label={product.name}
                           className="product-slide__link"
                           onPointerEnter={() => prefetchRoute(detailPath, product)}
                           onPointerDown={() => prefetchRoute(detailPath, product)}
                           onFocus={() => prefetchRoute(detailPath, product)}
-                          onMouseMove={(e) => moveCursorLabel(e, priceText)}
+                          onMouseMove={moveCursorLabel}
                           onMouseLeave={hideCursorLabel}
                           onClick={(e) => {
                             e.preventDefault();
@@ -294,9 +280,7 @@ export function PantryPage() {
                             loading="eager"
                             decoding="async"
                           />
-                          <span className="product-slide__touch-pill">
-                            {priceText ? `${product.name} · ${priceText}` : product.name}
-                          </span>
+                          <span className="product-slide__touch-pill">{product.name}</span>
                         </a>
                       </div>
                     );

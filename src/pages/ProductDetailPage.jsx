@@ -8,7 +8,6 @@ import { TextReveal } from '../components/TextReveal';
 import { JarCanvasLabel } from '../components/JarCanvasLabel';
 import { PhotoSlider } from '../components/PhotoSlider';
 import { BRAND_TEMPLATE } from '../../shared/brandTemplate';
-import { formatPKR } from '../utils/currency';
 import './ProductDetailPage.css';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -246,32 +245,6 @@ export function ProductDetailPage() {
                   </span>
                 ))}
               </div>
-              {(() => {
-                const pricedVariants = Array.isArray(product.variants)
-                  ? product.variants.filter((v) => Number(v?.pricePkr) > 0)
-                  : [];
-                if (pricedVariants.length > 0) {
-                  return (
-                    <p className="product-meta__value" style={{ marginTop: '12px', fontWeight: 600 }}>
-                      {pricedVariants
-                        .map((v) =>
-                          v.size
-                            ? `${v.size} · ${formatPKR(v.pricePkr)}`
-                            : formatPKR(v.pricePkr)
-                        )
-                        .join(' / ')}
-                    </p>
-                  );
-                }
-                if (product.pricePkr > 0) {
-                  return (
-                    <p className="product-meta__value" style={{ marginTop: '12px', fontWeight: 600 }}>
-                      {formatPKR(product.pricePkr)}
-                    </p>
-                  );
-                }
-                return null;
-              })()}
             </div>
 
             <div className="product-meta__col">
@@ -306,13 +279,11 @@ export function ProductDetailPage() {
         <div className="other-products__track">
           {otherProducts.map((item) => {
             const path = lang === 'en' ? `/en/dispensa/${item.slug}` : `/dispensa/${item.slug}`;
-            const itemPrice = item.pricePkr > 0 ? formatPKR(item.pricePkr) : '';
-            const itemAccessibleName = itemPrice ? `${item.name} (${itemPrice})` : item.name;
             return (
               <a
                 key={item.slug}
                 href={path}
-                aria-label={itemAccessibleName}
+                aria-label={item.name}
                 className="other-product-card"
                 onPointerEnter={() => prefetchRoute(path, item)}
                 onPointerDown={() => prefetchRoute(path, item)}
@@ -330,9 +301,7 @@ export function ProductDetailPage() {
                     loading="lazy"
                     decoding="async"
                   />
-                  <span className="other-product-card__touch-pill">
-                    {itemPrice ? `${item.name} · ${itemPrice}` : item.name}
-                  </span>
+                  <span className="other-product-card__touch-pill">{item.name}</span>
                 </div>
               </a>
             );

@@ -248,21 +248,6 @@ export function AdminProductsTab({
                 }
               />
 
-              <label className="admin-label">Base Retail Price (PKR)</label>
-              <input
-                type="number"
-                min="0"
-                step="50"
-                className="admin-input"
-                value={productDraft.pricePkr ?? 0}
-                onChange={(e) =>
-                  setProductDraft({
-                    ...productDraft,
-                    pricePkr: Math.max(0, Number(e.target.value) || 0),
-                  })
-                }
-              />
-
               <div className="admin-inline-row">
                 <div>
                   <label className="admin-label">Sort Order</label>
